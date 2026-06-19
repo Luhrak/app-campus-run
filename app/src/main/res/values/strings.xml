@@ -1,0 +1,66 @@
+<resources>
+
+    <!-- GENERAL -->
+    <string name="app_name">Campus Run!</string>
+    <string name="timer">000.00</string>
+    <string name="coord">0.00</string>
+    <string name="map_description">Card of the campus</string>
+    <string name="pin_description">Dot that shows where the player is on the map of the Campus</string>
+    <string name="second_abbreviation">sec</string>
+    <string name="meter_abbreviation">m</string>
+    <string name="yes">yes</string>
+    <string name="no">no</string>
+    <string name="cancel">Cancel</string>
+    <string name="go">Go</string>
+    <string name="undo">Undo</string>
+    <string name="deleted">Deleted</string>
+
+    <!-- START FRAG -->
+    <string name="btn_createRun">Create Run</string>
+    <string name="btn_retry">Retry</string>
+
+    <string name="heading_rename">Rename?</string>
+
+    <!-- CREATE FRAG -->
+    <string name="heading_create">Create Run</string>
+    <string name="btn_start">Start</string>
+    <string name="edit_nameHint">Username</string>
+    <string name="crt_flag_default_name">Flag</string>
+    <string name="editflag">🏳</string>
+
+    <!-- GAME FRAG -->
+    <string name="heading_game">Current Run</string>
+    <string name="btn_result">Results</string>
+    <string name="btn_setFlagPos">Flag</string>
+
+    <!-- RESULT FRAG -->
+    <string name="rslt_btn_done">Done</string>
+
+    <string name="rslt_txt_won">Run Completed</string>
+    <string name="rslt_txt_won_desc">Well done</string>
+    <string name="rslt_txt_abort">Run Aborted</string>
+    <string name="rslt_txt_abort_desc">Would you like to try again</string>
+
+    <string name="rslt_txt_stats_desc">Here are your run statistics:</string>
+    <string name="rslt_txt_time">Your Time:</string>
+    <string name="rslt_txt_distance">Run Distance:</string>
+    <string name="rslt_txt_flags">Flags:</string>
+
+    <!-- ALERTS & TOASTS -->
+    <string name="alrt_overwrite_run_heading">Overwriting old run</string>
+    <string name="alrt_overwrite_run">Do you really want to overwrite your previously created run and make a new one? This also deletes your highscores. You can still go cancel but once you start the new run it is overwritten.</string>
+    <string name="alrt_fine_loc_req_heading">Permissions required</string>
+    <string name="alrt_fine_loc_req">This app requires your precise location to function. You can change those permissions in the system settings.</string>
+    <string name="to_settings">To Settings</string>
+    <string name="abort_run_heading">Abort Run?</string>
+    <string name="abort_run">Are you sure you want to abort your current run? Your current score for this attempt won\'t be saved.</string>
+
+    <string name="tst_run_req">Create a run first</string>
+    <string name="tst_fine_loc_req">Fine location tracking is required for this feature</string>
+    <string name="tst_flag_minimum">Add at least two flags to start</string>
+    <string name="tst_flag_proximity">Can\'t place a flag so close to another</string>
+    <string name="tst_flag_bounds">Can\'t place a flag outside of the campus</string>
+    <string name="tst_name_req">Type in your name first</string>
+    <string name="tst_dreq">Type in your name first</string>
+
+</resources>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav"
+    app:startDestination="@id/start">
+
+    <fragment
+        android:id="@+id/result"
+        android:name="de.hsfl.lukas_sara.campusrun.Result"
+        android:label="fragment_result"
+        tools:layout="@layout/fragment_result" >
+        <action
+            android:id="@+id/action_result_to_start"
+            app:destination="@id/start" />
+        <action
+            android:id="@+id/action_result_to_game"
+            app:destination="@id/game" />
+    </fragment>
+    <fragment
+        android:id="@+id/create"
+        android:name="de.hsfl.lukas_sara.campusrun.Create"
+        android:label="fragment_create"
+        tools:layout="@layout/fragment_create" >
+        <action
+            android:id="@+id/action_create_to_start"
+            app:destination="@id/start" />
+        <action
+            android:id="@+id/action_create_to_game"
+            app:destination="@id/game" />
+    </fragment>
+    <fragment
+        android:id="@+id/game"
+        android:name="de.hsfl.lukas_sara.campusrun.Game"
+        android:label="fragment_game"
+        tools:layout="@layout/fragment_game" >
+        <action
+            android:id="@+id/action_game_to_result"
+            app:destination="@id/result" />
+        <action
+            android:id="@+id/action_game_to_start"
+            app:destination="@id/start" />
+    </fragment>
+    <fragment
+        android:id="@+id/start"
+        android:name="de.hsfl.lukas_sara.campusrun.Start"
+        android:label="fragment_start"
+        tools:layout="@layout/fragment_start" >
+        <action
+            android:id="@+id/action_start_to_create"
+            app:destination="@id/create" />
+        <action
+            android:id="@+id/action_start_to_game"
+            app:destination="@id/game" />
+        <action
+            android:id="@+id/action_start_to_rename"
+            app:destination="@id/rename" />
+    </fragment>
+    <fragment
+        android:id="@+id/rename"
+        android:name="de.hsfl.lukas_sara.campusrun.Rename"
+        android:label="Rename" >
+        <action
+            android:id="@+id/action_rename_to_start"
+            app:destination="@id/start" />
+        <action
+            android:id="@+id/action_rename_to_game"
+            app:destination="@id/game" />
+    </fragment>
+</navigation>

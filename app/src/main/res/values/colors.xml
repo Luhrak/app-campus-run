@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="drop_shadow">#44000000</color>
+    <color name="bgfade">#80000000</color>
+    <color name="white">#FFEFEFEF</color>
+    <color name="grey_text">#FF8089A9</color>
+    <color name="background">#FF333746</color>
+    <color name="commonRegion">#FF2B2E3C</color>
+
+    <color name="btnGrey">#FF494E60</color>
+    <color name="btnGreyPressed">#FF767793</color>
+
+    <color name="CRblue">#FF4179C2</color>
+    <color name="CRblueBright">#FF95C3FF</color>
+    <color name="CRviolet">#FF9E4BC5</color>
+    <color name="CRvioletBright">#FFCF8DFF</color>
+
+    <color name="PlayerPin">#F44336</color>
+</resources>
